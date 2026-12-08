@@ -104,11 +104,10 @@ The data is saved and the program closes.
 
 ## Project files
 
-```
 inventory_management_system/
 ├── inventory_management_system.py   # main program
 ├── products.csv                     # saved product records
 ├── inventory_report.txt             # generated inventory report
 ├── screenshots/                     # output screenshots
 └── README.md                        # project documentation
-```
+
